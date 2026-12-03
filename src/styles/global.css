@@ -828,7 +828,7 @@ main {
 }
 
 /* Company logos. Each sits on a white tile so dark logos still show in dark
-   mode. Greyscale until hovered, so the page stays calm. */
+   mode. Always in full colour. */
 .logo-tile {
   display: inline-flex;
   align-items: center;
@@ -848,30 +848,17 @@ main {
   height: 100%;
   max-width: 9rem;
   object-fit: contain;
-  filter: grayscale(1);
-  opacity: 0.75;
-  transition: filter 0.2s ease, opacity 0.2s ease;
 }
 
+/* For logos that only come in white. */
 .logo-tile img.invert {
-  filter: invert(1) grayscale(1);
+  filter: invert(1);
 }
 
 .logo-tile:hover,
 .logo-tile:focus-visible {
   border-color: var(--accent);
   transform: translateY(-1px);
-}
-
-.logo-tile:hover img,
-.logo-tile:focus-visible img {
-  filter: none;
-  opacity: 1;
-}
-
-.logo-tile:hover img.invert,
-.logo-tile:focus-visible img.invert {
-  filter: invert(1);
 }
 
 .logo-tile-sm {
@@ -938,8 +925,7 @@ main {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .logo-tile,
-  .logo-tile img {
+  .logo-tile {
     transition: none;
   }
 

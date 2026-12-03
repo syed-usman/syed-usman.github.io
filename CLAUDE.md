@@ -95,7 +95,13 @@ to `main` publishes to the live site.** Only commit or push when asked.
 - **Privacy.** The site doesn't name current or past employers' clients,
   vendors, cloud providers or internal settings in posts, and has no phone
   number. Employer names appear only on the Work page and in `src/llms.ts`.
-  People other than Syed in photos have their faces blurred.
+  The one named client is Safco Dental Supply (the 2023 freelance role),
+  which Usman chose to name. Never describe internal details of employers'
+  systems (product names of internal platforms, providers, versions, exact
+  failure rates). People other than Syed in photos have their faces blurred.
+- **Logos** on the Work page live in `src/assets/logos/`, shown in full
+  colour on white tiles. relayr.io now redirects to an unrelated site, so
+  relayr links go to web.archive.org copies.
 - **Images go in `src/assets/`**, not `public/`, so Astro resizes and
   optimises them. In `.astro` pages, import the image and use `Figure`:
 

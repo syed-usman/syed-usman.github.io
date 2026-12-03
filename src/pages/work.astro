@@ -17,6 +17,7 @@ import relayrLogo from '../assets/logos/relayr.svg';
 import munichReLogo from '../assets/logos/munichre.svg';
 import colormassLogo from '../assets/logos/colormass.png';
 import yotascaleLogo from '../assets/logos/yotascale.svg';
+import safcoLogo from '../assets/logos/safco.svg';
 import nustLogo from '../assets/logos/nust.png';
 import awsSaaBadge from '../assets/logos/aws-saa.png';
 
@@ -33,6 +34,7 @@ const links = {
   munichRe: 'https://www.munichre.com',
   franzArchive: 'https://web.archive.org/web/20220925211325/https://relayr.io/franz/',
   colormass: 'https://www.colormass.com',
+  safco: 'https://www.safcodental.com',
   yotascaleArchive: 'https://web.archive.org/web/20170508211619/http://www.yotascale.com/',
   nust: 'https://nust.edu.pk',
   awsSaa: 'https://aws.amazon.com/certification/certified-solutions-architect-associate/',
@@ -46,6 +48,7 @@ const logo = {
   relayr: { src: relayrLogo, alt: 'relayr', href: links.relayrArchive },
   munichRe: { src: munichReLogo, alt: 'Munich Re', href: links.munichRe },
   colormass: { src: colormassLogo, alt: 'Colormass', href: links.colormass, invert: true },
+  safco: { src: safcoLogo, alt: 'Safco Dental Supply', href: links.safco },
   yotascale: { src: yotascaleLogo, alt: 'YotaScale', href: links.yotascaleArchive },
 } satisfies Record<string, Logo>;
 
@@ -53,6 +56,7 @@ const logo = {
 const wall: (Logo & { role: string })[] = [
   { ...logo.multiverse, role: 'multiverse' },
   { ...logo.stackfuel, role: 'multiverse' },
+  { ...logo.safco, role: 'freelance' },
   { ...logo.munichRe, role: 'relayr' },
   { ...logo.relayr, role: 'relayr' },
   { ...logo.colormass, role: 'colormass' },
@@ -134,7 +138,9 @@ const roles: Role[] = [
     title: 'DevOps Engineer',
     dates: 'Jun – Nov 2023',
     place: 'Berlin',
-    note: 'Through a contracting agency, for a US dental supplies retailer running a high-volume online store.',
+    note: 'Through a contracting agency, for Safco Dental Supply, a US dental supplies retailer running a high-volume online store.',
+    logos: [logo.safco],
+    links: [{ label: 'safcodental.com', href: links.safco }],
     items: [
       'Built the infrastructure the retailer needed to expand into a new country. Their store runs on Magento Cloud with a lot of other platforms connected to it, and handles hundreds of thousands in revenue a day.',
     ],
@@ -230,7 +236,7 @@ const glance = [
   { year: '2015', where: 'YotaScale', what: 'AWS cost analytics' },
   { year: '2017', where: 'Colormass', what: '3D editor in the browser, first Kubernetes' },
   { year: '2018', where: 'relayr (Munich Re)', what: 'Industrial IoT, then tech lead of 8' },
-  { year: '2023', where: 'Freelance', what: 'E-commerce infrastructure' },
+  { year: '2023', where: 'Freelance', what: 'E-commerce infrastructure for Safco Dental Supply' },
   { year: '2023', where: 'Jillion', what: 'AWS platform from scratch' },
   { year: '2024', where: 'Multiverse', what: 'Kubernetes platform, built with AI agents' },
 ];
