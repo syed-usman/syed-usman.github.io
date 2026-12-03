@@ -82,6 +82,9 @@ to `main` publishes to the live site.** Only commit or push when asked.
   for onboarding, workshops and the moments that matter." Never say "no office
   days". Location is "Berlin". Only claim AI work on infrastructure, not web
   development or apps.
+- **His given name is Usman.** First-person copy says "I’m Usman", never
+  "I’m Syed". The full name "Syed Usman" is fine in titles, the wordmark and
+  metadata.
 - **No GitHub link.** Syed's GitHub profile is sparse, so the site doesn't
   link to it.
 - **URLs keep the old Jekyll format.** `trailingSlash: 'always'` and
