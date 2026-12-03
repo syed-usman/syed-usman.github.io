@@ -827,6 +827,128 @@ main {
   list-style: none;
 }
 
+/* Company logos. Each sits on a white tile so dark logos still show in dark
+   mode. Greyscale until hovered, so the page stays calm. */
+.logo-tile {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 2.75rem;
+  padding: 0.5rem 0.75rem;
+  background: #fff;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  text-decoration: none;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.logo-tile img {
+  display: block;
+  width: auto;
+  height: 100%;
+  max-width: 9rem;
+  object-fit: contain;
+  filter: grayscale(1);
+  opacity: 0.75;
+  transition: filter 0.2s ease, opacity 0.2s ease;
+}
+
+.logo-tile img.invert {
+  filter: invert(1) grayscale(1);
+}
+
+.logo-tile:hover,
+.logo-tile:focus-visible {
+  border-color: var(--accent);
+  transform: translateY(-1px);
+}
+
+.logo-tile:hover img,
+.logo-tile:focus-visible img {
+  filter: none;
+  opacity: 1;
+}
+
+.logo-tile:hover img.invert,
+.logo-tile:focus-visible img.invert {
+  filter: invert(1);
+}
+
+.logo-tile-sm {
+  flex: none;
+  width: 2.75rem;
+  padding: 0.3rem;
+}
+
+.logo-wall {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 0 0 2.5rem;
+  padding: 0;
+  list-style: none;
+}
+
+.logo-wall .logo-tile {
+  height: 3.25rem;
+  padding: 0.65rem 1rem;
+}
+
+.role-logos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.9rem;
+}
+
+.role .role-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.1rem;
+  margin: -0.4rem 0 1.1rem;
+  padding: 0;
+  list-style: none;
+  font-size: 0.8rem;
+}
+
+.role .role-links li {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.role-links a {
+  color: var(--muted);
+  text-decoration-color: var(--rule);
+}
+
+.role-links a::after {
+  content: ' ↗';
+  color: var(--accent);
+}
+
+.role-links a:hover {
+  color: inherit;
+  text-decoration-color: var(--accent);
+}
+
+.toolbox dd.with-logo {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .logo-tile,
+  .logo-tile img {
+    transition: none;
+  }
+
+  .logo-tile:hover,
+  .logo-tile:focus-visible {
+    transform: none;
+  }
+}
+
 .role {
   display: grid;
   grid-template-columns: 11rem minmax(0, 1fr);
