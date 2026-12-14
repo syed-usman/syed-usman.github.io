@@ -30,7 +30,7 @@ draft: true   # optional; drafts only appear in `npm run dev`
 
 ## Images
 
-No post has images yet. When one does, put them in
+Images go in
 `src/assets/posts/<slug>/` and reference them relative to the post, with the
 caption straight after:
 

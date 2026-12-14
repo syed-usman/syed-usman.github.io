@@ -34,6 +34,16 @@ We also took out things that didn't pay off. The pipeline used to enforce which 
 
 Outside work it's smaller stuff. This website is built and maintained with Claude Code, including the writing guide it follows so the posts don't sound like an AI wrote them. I also have a skill built from about 800 of my own LinkedIn conversations, so draft replies to recruiters sound like me. It never sends anything. It drafts, and I decide.
 
+Most of my Claude Code at home now happens on a Steam Deck, through [Deckhand](https://syed-usman.github.io/deckhand/), an app I built so I could use it without a keyboard. I hold a trigger and talk, Whisper turns that into text on the Deck in a few seconds, and I approve what Claude wants to do with the A button. The prompts are still short, they're just spoken now. A typical one: "Also this wheel when I tap the right backpad it's not useful remove it I just want a simple cursor". Backpad was Whisper's guess at trackpad. Claude got it anyway.
+
+![Deckhand on a Steam Deck: a spoken prompt asking Claude to add Deckhand to this post, with a side panel showing usage limits and CI status for the Deckhand repository](../../assets/posts/how-i-use-ai/deckhand-building-deckhand.png)
+<p class="photo-caption">Asking for this part of the post, by voice, on my Deck. Claude is working in the Deckhand repository; the panel on the right shows what's left of my limits and that CI is passing.</p>
+
+A lot of Deckhand was built from inside Deckhand. When I think of a feature, I say it while Claude is still busy with the last one, and it picks it up afterwards. That's how it got a chime for when Claude is done and a different one for when it needs me, so I can look somewhere else while it works. When restarting the app in Game Mode got stuck, Claude read Deckhand's own logs on the same Deck and found that quitting had hung for over seven minutes.
+
+![Deckhand's voice box while recording a spoken prompt](../../assets/posts/how-i-use-ai/deckhand-voice.png)
+<p class="photo-caption">Hold R2, say it, let go. Nothing is sent until I press A. (A demo project.)</p>
+
 When I updated my CV, I asked my work Claude to go through my git history, tickets and prompts and tell me what I'd actually done. It labelled every claim as seen, inferred or unknown, and pointed out where my memory and the evidence disagreed. That was more useful than anything I'd have written about myself, and less flattering.
 
 ## What I've settled on
