@@ -85,8 +85,10 @@ to `main` publishes to the live site.** Only commit or push when asked.
 - **His given name is Usman.** First-person copy says "I’m Usman", never
   "I’m Syed". The full name "Syed Usman" is fine in titles, the wordmark and
   metadata.
-- **No GitHub link.** Syed's GitHub profile is sparse, so the site doesn't
-  link to it.
+- **GitHub.** The footer links to github.com/syed-usman, and the Work page
+  has an "Open source" section (`openSource` in `src/pages/work.astro`)
+  listing the four showcased projects. Keep it in sync with the profile
+  README in the `syed-usman/syed-usman` repo.
 - **URLs keep the old Jekyll format.** `trailingSlash: 'always'` and
   `build.format: 'directory'` in `astro.config.mjs`, and posts at
   `/YYYY-MM-DD/slug/`. Changing either breaks existing links and search

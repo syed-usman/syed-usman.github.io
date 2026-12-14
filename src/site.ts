@@ -23,6 +23,7 @@ export const NAV = [
 
 export const SOCIAL = [
   { label: 'LinkedIn', href: 'https://www.linkedin.com/in/syedusmankaleem/' },
+  { label: 'GitHub', href: 'https://github.com/syed-usman' },
   { label: 'Atom feed', href: '/atom.xml' },
 ];
 
