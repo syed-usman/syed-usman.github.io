@@ -1326,3 +1326,18 @@ html:has(.lightbox[open]) {
 .lightbox-close:focus-visible {
   background: rgb(255 255 255 / 0.3);
 }
+
+.toolbox.open-source {
+  grid-template-columns: 15rem minmax(0, 1fr);
+  margin-bottom: 3rem;
+}
+
+.toolbox.open-source dt {
+  font-size: 0.85rem;
+}
+
+@media (max-width: 40rem) {
+  .toolbox.open-source {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

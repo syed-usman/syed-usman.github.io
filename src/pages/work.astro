@@ -241,6 +241,33 @@ const glance = [
   { year: '2024', where: 'Multiverse', what: 'Kubernetes platform, built with AI agents' },
 ];
 
+const openSource = [
+  {
+    name: 'kubernetes-infra',
+    href: 'https://github.com/syed-usman/kubernetes-infra',
+    site: 'https://syed-usman.github.io/kubernetes-infra/',
+    text: 'A production-style Kubernetes platform on your laptop in one command (kind, Gateway API, Prometheus, Grafana, Loki), plus a tested Helm chart for services.',
+  },
+  {
+    name: 'JupyterHub Kubernetes Dashboard',
+    href: 'https://github.com/syed-usman/jupyterhub-kubernetes-dashboard',
+    site: 'https://syed-usman.github.io/jupyterhub-kubernetes-dashboard/',
+    text: 'An operations dashboard for Zero to JupyterHub: user servers, nodes, spawn times and what needs attention, in one helm install.',
+  },
+  {
+    name: 'Headroom',
+    href: 'https://github.com/syed-usman/headroom',
+    site: 'https://syed-usman.github.io/headroom/',
+    text: 'A macOS app and CLI that explains where “System Data” went and gets the space back safely, with a 7-day undo.',
+  },
+  {
+    name: 'Deckhand',
+    href: 'https://github.com/syed-usman/deckhand',
+    site: 'https://syed-usman.github.io/deckhand/',
+    text: 'Claude Code on a Steam Deck with no keyboard: push-to-talk prompts, a trackpad prompt ring and button approvals.',
+  },
+];
+
 const toolbox = [
   ['Cloud', 'AWS, Azure, Hetzner, Scaleway, IONOS'],
   ['Kubernetes', 'Managed and self-run clusters, Helm, Traefik, ArgoCD, Velero'],
@@ -362,6 +389,24 @@ const toolbox = [
         ))
       }
     </ol>
+
+    <section aria-labelledby="open-source">
+      <h2 id="open-source" class="section-label">Open source</h2>
+      <dl class="toolbox open-source">
+        {
+          openSource.map((p) => (
+            <>
+              <dt>
+                <a href={p.href}>{p.name}</a>
+              </dt>
+              <dd>
+                {p.text} <a href={p.site}>Website</a>
+              </dd>
+            </>
+          ))
+        }
+      </dl>
+    </section>
 
     <div class="two-col">
       <section aria-labelledby="toolbox">
