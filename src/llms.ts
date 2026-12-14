@@ -1,4 +1,5 @@
 import { SITE, SOCIAL, formatDate, getPosts, postUrl } from './site';
+import { PROJECTS } from './projects';
 
 // Plain-markdown profile for AI agents and LLM crawlers (https://llmstxt.org).
 // Keep in sync with the Work and About pages.
@@ -49,6 +50,7 @@ export async function llmsTxt(site: URL, full: boolean): Promise<string> {
 - [Home](${new URL('/', site).href}): summary and selected work
 - [Work](${new URL('/work/', site).href}): full experience
 - [About](${new URL('/about/', site).href}): background and how I work
+- [Projects](${new URL('/projects/', site).href}): open-source projects
 - [Writing](${new URL('/writing/', site).href}): all posts
 - [Full text for agents](${new URL('/llms-full.txt', site).href}): this file plus every post in markdown
 `;
@@ -58,7 +60,11 @@ ${posts
   .map((p) => `- [${p.data.title}](${new URL(postUrl(p), site).href})${p.data.description ? `: ${p.data.description}` : ''}`)
   .join('\n')}
 `;
-  if (!full) return `${profile}\n${pages}\n${list}`;
+  const projects = `## Open-source projects
+
+${PROJECTS.map((p) => `- [${p.name}](${p.site}): ${p.tagline} Code: ${p.repo}`).join('\n')}
+`;
+  if (!full) return `${profile}\n${projects}\n${pages}\n${list}`;
 
   const bodies = posts
     .map(
@@ -66,5 +72,5 @@ ${posts
         `---\n\n# ${p.data.title}\n\nURL: ${new URL(postUrl(p), site).href}\nPublished: ${formatDate(p.data.date)}\n\n${(p.body ?? '').trim()}\n`,
     )
     .join('\n');
-  return `${profile}\n${list}\n${bodies}`;
+  return `${profile}\n${projects}\n${list}\n${bodies}`;
 }

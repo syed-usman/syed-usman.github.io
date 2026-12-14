@@ -1,0 +1,58 @@
+---
+import { Image } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import { PROJECTS } from '../projects';
+---
+
+<Base
+  title="Projects"
+  description="Open-source projects by Syed Usman: a Kubernetes platform on your laptop, a JupyterHub operations dashboard, a macOS storage tool and Claude Code on a Steam Deck."
+>
+  <div class="wrap">
+    <header class="page-header narrow">
+      <p class="eyebrow">Projects</p>
+      <h1>Things I’ve built</h1>
+      <p class="lead">
+        Open-source tools I made because I wanted them myself. Each one has its own website, and the code is on
+        <a href="https://github.com/syed-usman">GitHub</a>.
+      </p>
+    </header>
+
+    <div class="projects">
+      {
+        PROJECTS.map((p) => (
+          <article class="project" id={p.id}>
+            <a class="project-shot" href={p.site} tabindex="-1" aria-hidden="true">
+              <Image src={p.shot} alt="" widths={[600, 900, 1400]} sizes="(max-width: 48rem) 92vw, 34rem" />
+            </a>
+            <div class="project-body">
+              <div class="project-head">
+                <Image class="project-logo" src={p.logo} alt="" width={96} height={96} />
+                <div>
+                  <h2>
+                    <a href={p.site}>{p.name}</a>
+                  </h2>
+                  <p class="project-tagline">{p.tagline}</p>
+                </div>
+              </div>
+              <p class="project-text">{p.text}</p>
+              <ul class="facts">
+                {p.tags.map((t) => (
+                  <li>{t}</li>
+                ))}
+              </ul>
+              <p class="project-links">
+                <a class="button" href={p.site}>
+                  {p.siteLabel}
+                </a>
+                <a class="button button-quiet" href={p.repo}>
+                  Code on GitHub
+                </a>
+              </p>
+            </div>
+          </article>
+        ))
+      }
+    </div>
+  </div>
+</Base>

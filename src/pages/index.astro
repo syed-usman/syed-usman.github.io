@@ -4,6 +4,7 @@ import Base from '../layouts/Base.astro';
 import PostList from '../components/PostList.astro';
 import portrait from '../assets/display-picture.jpg';
 import { SITE, getPosts } from '../site';
+import { PROJECTS } from '../projects';
 
 const posts = await getPosts();
 
@@ -123,6 +124,25 @@ const cases = [
         ))
       }
     </div>
+  </section>
+
+  <section class="wrap" aria-labelledby="built">
+    <h2 id="built" class="section-label">Things I’ve built</h2>
+    <div class="project-grid">
+      {
+        PROJECTS.map((p) => (
+          <a class="project-card" href={`/projects/#${p.id}`}>
+            <Image class="project-card-shot" src={p.shot} alt="" widths={[480, 800]} sizes="(max-width: 48rem) 92vw, 18rem" />
+            <span class="project-card-head">
+              <Image class="project-logo" src={p.logo} alt="" width={64} height={64} />
+              <b>{p.short ?? p.name}</b>
+            </span>
+            <span class="project-card-text">{p.tagline}</span>
+          </a>
+        ))
+      }
+    </div>
+    <p><a class="case-link" href="/projects/">All projects, with screenshots and links →</a></p>
   </section>
 
   <section class="wrap" aria-labelledby="writing">

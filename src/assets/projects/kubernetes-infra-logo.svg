@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 32 32">
+  <!-- kubernetes-infra: a platform in layers, in the project's blue -->
+  <rect width="32" height="32" rx="7" fill="#0b0f17"/>
+  <path d="M16 6 26 11 16 16 6 11Z" fill="#8fb4ff"/>
+  <path d="M6 15.5 16 20.5 26 15.5" fill="none" stroke="#5b8def" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M6 20.5 16 25.5 26 20.5" fill="none" stroke="#3e6fd6" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>
