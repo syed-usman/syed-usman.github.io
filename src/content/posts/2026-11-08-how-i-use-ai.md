@@ -44,6 +44,8 @@ A lot of Deckhand was built from inside Deckhand. When I think of a feature, I s
 ![Deckhand's voice box while recording a spoken prompt](../../assets/posts/how-i-use-ai/deckhand-voice.png)
 <p class="photo-caption">Hold R2, say it, let go. Nothing is sent until I press A. (A demo project.)</p>
 
+The newest feature came the same way. I wanted to use the Deck with my work account too, without work and personal mixing. So Deckhand now has profiles. Each one has its own Claude account, its own project folders and its own Chrome profile. A project in my work folder always opens with the work account, and a merge request link from it opens in the Chrome profile that's logged in to work, not my personal one, where it wouldn't load.
+
 When I updated my CV, I asked my work Claude to go through my git history, tickets and prompts and tell me what I'd actually done. It labelled every claim as seen, inferred or unknown, and pointed out where my memory and the evidence disagreed. That was more useful than anything I'd have written about myself, and less flattering.
 
 ## What I've settled on
